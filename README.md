@@ -1,4 +1,4 @@
-# 🌾 Agri-LLaVA – Multilingual and Voice Assistant Crop Disease Diagnosis System
+# Agri-LLaVA – Multilingual and Voice Assistant Crop Disease Diagnosis System
 
 Agri-LLaVA is a Vision-Language AI system designed to help farmers identify crops, pests, and plant diseases using images and natural language queries in **English, Hindi, and Telugu**.
 
@@ -10,19 +10,19 @@ The system combines:
 
 ---
 
-## 🚀 Features
+## Features
 
-- 📸 Image-based crop, pest, and disease identification
-- 🌱 Disease symptoms, causes, and treatment suggestions
-- 🗣️ Multilingual support (English | हिंदी | తెలుగు)
-- 🔊 Text-to-Speech for farmer-friendly interaction
-- 🧠 LoRA adapters for domain-specific fine-tuning
-- ♻️ Context-aware follow-up questions
-- ⚡ Optimized for low VRAM and faster inference
+- Image-based crop, pest, and disease identification
+- Disease symptoms, causes, and treatment suggestions
+- Multilingual support (English | हिंदी | తెలుగు)
+- Text-to-Speech for farmer-friendly interaction
+- LoRA adapters for domain-specific fine-tuning
+- Context-aware follow-up questions
+- Optimized for low VRAM and faster inference
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 
 - **Base Model:** Qwen2.5-VL (7B)
 - **Fine-Tuning:** LoRA (Low-Rank Adaptation)
@@ -31,7 +31,7 @@ The system combines:
 
 ---
 
-## 📊 Mathematical Foundations
+## Mathematical Foundations
 
 - Vision Transformer (ViT)
 - Multi-Head Self Attention
@@ -44,26 +44,26 @@ The system combines:
 
 ---
 
-## 📂 Dataset Used
+## Dataset Used
 
 **Agri-LLaVA Dataset**
 - Agricultural pests and disease images
 - Instruction-tuned conversations
 
-🔗 Dataset link:
+Dataset link:
 https://huggingface.co/datasets/Agri-LLaVA-Anonymous/Agricultural_pests_and_diseases_instruction_tuning_data
 
 ---
 
 ## ⚙️ Installation & Setup
 
-### 1️⃣ Install Ollama
+### 1️ Install Ollama
 ```bash
 ollama serve
 ollama pull qwen2.5vl:7b
-### 2️⃣ Install Python Dependencies
+### 2️ Install Python Dependencies
 pip install -r requirements.txt
-###3️⃣ Run the Application
+###3️ Run the Application
 python app1.py
 ###Open browser: 
 http://localhost:5000
